@@ -1,0 +1,129 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - AI ChatBot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            color: #333;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .feature {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 About AI ChatBot</h1>
+        
+        <p>Welcome to AI ChatBot - your intelligent virtual assistant powered by Natural Language Processing!</p>
+        
+        <h2>What is AI ChatBot?</h2>
+        <p>AI ChatBot is an intelligent conversational agent designed to assist users with various queries, provide information, and engage in meaningful conversations. Built using Flask and NLP technologies, it represents a modern approach to human-computer interaction.</p>
+        
+        <h2>Key Features</h2>
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">💬</div>
+                <h3>Natural Conversations</h3>
+                <p>Engage in human-like dialogue</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🧠</div>
+                <h3>Intelligent Responses</h3>
+                <p>Pattern-based understanding</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⚡</div>
+                <h3>Instant Replies</h3>
+                <p>Real-time processing</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📊</div>
+                <h3>Analytics</h3>
+                <p>Track conversations & stats</p>
+            </div>
+        </div>
+        
+        <h2>Technologies Used</h2>
+        <p><strong>Backend:</strong> Python, Flask, NLTK, Scikit-learn</p>
+        <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript</p>
+        <p><strong>Database:</strong> SQLite</p>
+        
+        <h2>Creator</h2>
+        <p>This project was developed as a BSc Computer Science final year project to demonstrate practical applications of Natural Language Processing and web development.</p>
+        
+        <a href="/" class="back-btn">← Back to Chat</a>
+    </div>
+</body>
+</html>
